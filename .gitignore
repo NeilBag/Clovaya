@@ -1,0 +1,24 @@
+# Rust build output
+/target/
+/src-tauri/target/
+**/*.rs.bk
+
+# Node dependencies and tooling cache
+/node_modules/
+.vite/
+
+# Generated frontend bundle (rebuilt by `npm run build`)
+/dist/
+
+# Generated Tauri files
+/src-tauri/gen/
+
+# Build / check logs
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

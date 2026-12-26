@@ -1,0 +1,23 @@
+{
+  "title": "Manuel d'aide",
+  "lede": "Clovaya est un nettoyeur Windows local. Analysez, vérifiez, puis nettoyez — rien ne quitte la machine.",
+  "quickStart": "Démarrage rapide",
+  "quickStartItems": [
+    "Ouvrez Health et lancez une analyse.",
+    "Vérifiez les résultats dans le tiroir ; excluez ce que vous voulez conserver.",
+    "Cliquez sur Clean selected et confirmez."
+  ],
+  "safety": "Sécurité",
+  "safetyItems": [
+    "Les points de réanalyse, jonctions et liens symboliques ne sont jamais suivis lors de la suppression.",
+    "Les emplacements système (System32, WinSxS, etc.) figurent sur une liste de refus stricte.",
+    "Les corrections du registre sont sauvegardées en fichiers .reg avant application.",
+    "La quarantaine conserve les fichiers supprimés 7 jours (Options → interrupteur).",
+    "Le mode essai à blanc prévisualise les suppressions sans rien supprimer."
+  ],
+  "data": "Emplacements des données",
+  "dataItems": [
+    "%LOCALAPPDATA%\\Clovaya\\ — état des analyses, journaux, sauvegardes, règles.",
+    "%APPDATA%\\Clovaya\\ — configuration."
+  ]
+}

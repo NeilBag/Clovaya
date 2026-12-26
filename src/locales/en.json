@@ -1,0 +1,23 @@
+{
+  "title": "Help manual",
+  "lede": "Clovaya is a local-first Windows cleaner. Scan, review, then clean — nothing leaves the machine.",
+  "quickStart": "Quick start",
+  "quickStartItems": [
+    "Open Health and run a scan.",
+    "Review findings in the drawer; exclude anything you want to keep.",
+    "Click Clean selected and confirm."
+  ],
+  "safety": "Safety",
+  "safetyItems": [
+    "Reparse points, junctions, and symlinks are never followed during deletion.",
+    "System locations (System32, WinSxS, etc.) are on a hard denylist.",
+    "Registry fixes are backed up as .reg files before applying.",
+    "Quarantine keeps deleted files for 7 days (Options → toggle).",
+    "Dry-run mode previews removals without deleting."
+  ],
+  "data": "Data locations",
+  "dataItems": [
+    "%LOCALAPPDATA%\\Clovaya\\ — scan state, logs, backups, rules.",
+    "%APPDATA%\\Clovaya\\ — configuration."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Manual de ayuda",
+  "lede": "Clovaya es un limpiador de Windows local. Analice, revise y luego limpie: nada sale del equipo.",
+  "quickStart": "Inicio rápido",
+  "quickStartItems": [
+    "Abra Health y ejecute un análisis.",
+    "Revise los hallazgos en el panel; excluya lo que quiera conservar.",
+    "Haga clic en Clean selected y confirme."
+  ],
+  "safety": "Seguridad",
+  "safetyItems": [
+    "Los puntos de reanálisis, uniones y enlaces simbólicos nunca se siguen al eliminar.",
+    "Las ubicaciones del sistema (System32, WinSxS, etc.) están en una lista de denegación estricta.",
+    "Las correcciones del registro se respaldan como archivos .reg antes de aplicarse.",
+    "La cuarentena conserva los archivos eliminados 7 días (Opciones → interruptor).",
+    "El modo de prueba previa muestra las eliminaciones sin borrar."
+  ],
+  "data": "Ubicaciones de datos",
+  "dataItems": [
+    "%LOCALAPPDATA%\\Clovaya\\ — estado de análisis, registros, copias, reglas.",
+    "%APPDATA%\\Clovaya\\ — configuración."
+  ]
+}

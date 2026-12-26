@@ -1,0 +1,23 @@
+{
+  "title": "Hilfedokumentation",
+  "lede": "Clovaya ist ein lokaler Windows-Reiniger. Scannen, prüfen, dann bereinigen — nichts verlässt den Rechner.",
+  "quickStart": "Schnellstart",
+  "quickStartItems": [
+    "Öffnen Sie „Health“ und führen Sie einen Scan aus.",
+    "Prüfen Sie die Fundstellen im Drawer; schließen Sie aus, was Sie behalten wollen.",
+    "Klicken Sie auf „Clean selected“ und bestätigen Sie."
+  ],
+  "safety": "Sicherheit",
+  "safetyItems": [
+    "Reparse-Punkte, Verknüpfungen und Symlinks werden beim Löschen niemals verfolgt.",
+    "Systemorte (System32, WinSxS usw.) stehen auf einer harten Deny-Liste.",
+    "Registry-Korrekturen werden vor dem Anwenden als .reg-Dateien gesichert.",
+    "Die Quarantäne bewahrt gelöschte Dateien 7 Tage (Optionen → Schalter).",
+    "Der Dry-Run-Modus zeigt Entfernungen an, ohne zu löschen."
+  ],
+  "data": "Datenorte",
+  "dataItems": [
+    "%LOCALAPPDATA%\\Clovaya\\ — Scan-Status, Protokolle, Sicherungen, Regeln.",
+    "%APPDATA%\\Clovaya\\ — Konfiguration."
+  ]
+}
