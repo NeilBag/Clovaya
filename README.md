@@ -10,6 +10,9 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-2ea44f)
 
+<img width="1914" height="1030" alt="image" src="https://github.com/user-attachments/assets/d9aca042-fced-4b7d-9163-0f0a9f3c9104" />
+
+
 Clovaya is a **local-first, CCleaner-style Windows cleaner and maintenance suite** rebuilt from scratch in **Rust** with Tauri 2 and React/TypeScript. It covers the familiar ground — Health Check, Custom Clean, Registry Review, browser cleaning, 23 system tools, scheduler and a headless CLI — but swaps one-click cleanup for a review-first **Service Manual**: every finding names its rule, location, size, risk and reason, every destructive action is confirmed, and cleaned files can be restored from quarantine.
 
 **No telemetry. No account. No upsell. No Clovaya backend. No invented “PC health” score.**
